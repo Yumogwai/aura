@@ -4,7 +4,7 @@ Type one sentence about how your day went, and Aura instantly gives you a sharea
 an AI-styled color gradient, a one-word mood, and a short, playful horoscope-style blurb. One tap to
 download or share it as an image. No account — just type and get your aura.
 
-**Live:** https://beablod.github.io/aura
+**Live:** https://yumogwai.github.io/aura
 
 ## How it works
 

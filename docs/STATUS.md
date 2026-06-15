@@ -15,7 +15,7 @@
 - Flow wired: input → "reading" beat → reveal, plus download/share (html-to-image + Web Share)
 
 ## 🔨 In progress
-- First deploy to GitHub Pages — repo `Beablod/aura`, target URL `https://beablod.github.io/aura`
+- First deploy to GitHub Pages — repo `Yumogwai/aura`, target URL `https://yumogwai.github.io/aura`
 
 ## ⏭️ Next
 - Confirm the live URL actually loads the app
