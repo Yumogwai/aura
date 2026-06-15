@@ -2,26 +2,30 @@
 
 > Living state file. CLAUDE.md holds the stable rules; this holds what's happening right now.
 
-**Current phase:** First deploy (Phase 6)
+**Current phase:** Live — v1 deployed 🎉
 **Last updated:** 2026-06-15
 
 ## ✅ Done
 - Discovery + lean scope agreed: static, no-account portfolio toy (skip auth/payments/legal pages)
-- Stack chosen: Vite + React 19 + TypeScript + Tailwind v4 + Motion + html-to-image
+- Stack: Vite + React 19 + TypeScript + Tailwind v4 + Motion + html-to-image
 - Scaffolded; production build green
-- Design: "liquid glass" ethereal direction implemented and verified live in the dev preview
+- Design: "liquid glass" ethereal direction, implemented and verified live in the dev preview
 - Aura engine (`src/lib/aura.ts`): local sentiment/keyword → mood family → curated palette + blurb
   (hashed for stability; hybrid seam to swap in Claude later)
-- Flow wired: input → "reading" beat → reveal, plus download/share (html-to-image + Web Share)
+- Flow: input → "reading" beat → reveal, plus download/share (html-to-image + Web Share)
+- Repo: github.com/Yumogwai/aura (public)
+- CI/CD: GitHub Actions builds and publishes to Pages on every push to `main`
+- **Deployed live: https://yumogwai.github.io/aura — verified (200, /aura/ assets load)**
 
 ## 🔨 In progress
-- First deploy to GitHub Pages — repo `Yumogwai/aura`, target URL `https://yumogwai.github.io/aura`
+- — nothing in flight
 
-## ⏭️ Next
-- Confirm the live URL actually loads the app
-- (Optional) swap the local engine for real Claude via a Cloudflare Worker
-- (Optional, if it grows) analytics, custom domain, favicon/OG image, richer mood lexicon
+## ⏭️ Next (all optional)
+- Swap the local engine for real Claude via a Cloudflare Worker (the `generateAura()` seam)
+- Bump the GitHub Actions (checkout / setup-node / upload-artifact) off the deprecated Node 20 runtime
+- Polish: favicon + OG/social-preview image, richer mood lexicon, analytics, custom domain
 
 ## ❓ Open decisions / parking lot
-- AI provider when we add it (leaning Claude, per the product's ecosystem)
-- Whether to add a favicon + OG/social-preview image for nicer link sharing
+- AI provider when we add it (leaning Claude)
+- GitHub identity note: an env token operates as **Yumogwai** (overrides the Beablod keyring), so the
+  repo and deploy live under Yumogwai
